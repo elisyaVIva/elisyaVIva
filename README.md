@@ -1,4 +1,4 @@
-<img width="736" height="414" alt="download - 2026-12-24T185650 170" src="https://github.com/user-attachments/assets/1529e992-278f-41e9-ab88-a14a20400e3f" />
+
 ## ﮩ٨ـﮩﮩ٨ـ♡ﮩ٨ـﮩﮩ٨ـ
 
 
