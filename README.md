@@ -10,10 +10,18 @@
 
 <img width="498" height="211" alt="ElysiaHiLoveElfGIFElysiaHiloveelfLoveelfGIF--ezgif com-optimize (2)" src="https://github.com/user-attachments/assets/9365c5fa-3f0a-41d4-80b1-08069e3811de" />
 
+<img width="489" height="423" alt="SunnaApprovesGIFSunnaApprovesZenlesszonezeroGIF--ezgif com-optimize" src="https://github.com/user-attachments/assets/b81a65e0-f407-4f92-8ec4-3616cc20686b" />
 
 
 
-𓂃 ࣪˖ ִֶָ🐇་༘࿐
+<img width="500" height="500" alt="download (6)" src="https://github.com/user-attachments/assets/6679a519-7902-4780-aad1-498be526267f" />
+
+<img width="480" height="270" alt="download7-ezgif com-optimize" src="https://github.com/user-attachments/assets/59cefd82-5470-4fea-96b6-eba39fd49384" />
+
+
+<img width="735" height="520" alt="DAISY" src="https://github.com/user-attachments/assets/2ce84cb2-e63b-4ee0-9dc3-44f134390f4b" />
+i like daisy ngl. such a cute rabbit awwwwwwwww
+
 
 
 
